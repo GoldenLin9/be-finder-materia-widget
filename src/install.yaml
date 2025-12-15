@@ -1,7 +1,6 @@
 ---
 general:
   name: Be Finder
-  group: Materia
   height: 600
   width: 1050
   in_catalog: No
@@ -23,3 +22,5 @@ meta_data:
     Be Finder is used to locate 'be' verbs such as 'be', 'am', 'being' etc. in any block of text.
   excerpt: >
     This is used to locate 'be' verbs such as 'be', 'am', 'being' etc. in any block of text.
+  update_method: github
+  repo: ucfopen/be-finder-materia-widget

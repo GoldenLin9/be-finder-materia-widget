@@ -9,12 +9,12 @@
     "angular-sanitize": "^1.6.9",
     "jest": "^23.6.0",
     "jest-coffee-preprocessor": "^1.0.0",
-    "materia-widget-development-kit": "^2.3.0"
+    "materia-widget-development-kit": "3.0.4"
   },
   "scripts": {
-    "start": "webpack-dev-server",
-    "build-dev": "webpack",
-    "build": "webpack -p",
+    "start": "mwdk-start",
+    "build": "mwdk-build-prod",
+    "build-dev": "mwdk-build-dev",
     "test": "TZ='America/New_York' jest --verbose",
     "test-ci": "TZ='America/New_York' CI=true jest --ci --useStderr --coverage --coverageReporters text-summary cobertura"
   },
@@ -39,7 +39,7 @@
       }
     }
   },
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": "University of Central Florida, Center for Distributed Learning",
   "description": "This is used to locate 'be' verbs such as 'be', 'am', 'being' etc. in any block of text.",
   "license": "AGPL-3.0"
